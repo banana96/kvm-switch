@@ -49,6 +49,9 @@ Download `KVMSwitch.exe` from the Assets section of the release.
 
 ### 3. Add your devices
 
+<img width="471" height="491" alt="screen shot" src="https://github.com/user-attachments/assets/e6108f86-439e-48ea-b7ab-4dfcd4db408d" />
+
+
 1. Open KVM Switch on your first computer.
 2. Click **+ Add Device**.
 3. Enter the other computer's IP address and port `5000`.
